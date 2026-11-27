@@ -7,11 +7,11 @@ A modern, responsive news dashboard built with **React, TypeScript, Tailwind CSS
 ### Dashboard Overview
 ![Dashboard Overview](./screenshots/dashboard-overview.png)
 
-### Football News
-![Football News](./screenshots/football-news.png)
+### Popover(Collapsed Sidebar)
+![Collapsed-SideBar(popover)](./screenshots/collapsed-sidebar-popover.png)
 
-### Collapsed Sidebar
-![Collapsed Sidebar](./screenshots/collapsed-sidebar.png)
+### Football News(Collapsed Sidebar)
+![Football News(Collapsed SideBar)](./screenshots/collapsed-sidebar.png)
 
 ## Features
 
